@@ -1,16 +1,45 @@
-## Hi there 👋
+# Hi there, I'm Nikhil Kumar Reddy Apur 👋
 
-<!--
-**Nikhil088/Nikhil088** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Data Analyst & Web / Full-Stack Specialist** focused on turning messy operational data into reliable reporting, clean workflows, and practical web solutions.
 
-Here are some ideas to get you started:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://linkedin.com/in/nikhil-apur)
+[![Portfolio](https://img.shields.io/badge/Portfolio-View_Work-00C4CC?style=flat-square&logo=canva)](https://nikhil088.github.io/Portfolio/)
+[![Email](https://img.shields.io/badge/Email-Reach_Out-D14836?style=flat-square&logo=gmail)](mailto:apurnikhil1@gmail.com)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🔍Overview
+- **Most Recent Role:** Web Content & Data Analyst, OrbisIQ Inc., USA(Dec 2025 - Nov 2026)
+- **Previous Role:** 
+- **M.S. in Computer Science**, Kent State University, USA(2023 - 2024)
+- **B.E. in Computer Science**, Vasavi College of Engineering, Hyderabad(2017 - 2021)
+- **Work Experience:**
+  - Full Stack Developer, Bright Mind Enrichment & Schooling, USA(Feb 2025 - Nov 2025)
+  - Data Analyst, Axtria India Pvt Ltd., (Feb 2022 - Dec 2022)
+- **Location:** Hyderabad, India.
+
+
+---
+
+### 🛠️ Toolkit & Skills
+- **Analytics & BI:** SQL, Python(NumPy, Pandas), Power BI(KPI Dashboards & Reporting, DAX), Advanced Excel(Formulas, Pivots, Data Validation), Data Transformation
+- **Web & Backend:** HTML5, CSS3, JavaScript, PHP, MySQL, LAMP Stack, REST APIs, JSON, XML
+- **CMS & DevOps:** Drupal, WordPress, SharePoint, Git, Linux/Unix, SSH, SFTP, Command-Line Automation
+
+---
+
+### 📂 Featured Projects & Work
+- **Personal Income & Expense Tracker (Excel):** Monthly income/expense tracking workbook with dynamic table rollups (`SUM`, `SUBTOTAL`), Year-to-Date totals, and monthly savings target tracking.
+- **Web & CMS Engineering:** Custom Drupal modules, WordPress plugins/themes, and Linux/LAMP workflow automation across academic and organizational projects.
+- **Analytics Portfolio (In Progress):** Multi-table Power BI & data cleaning case studies focused on star-schema modeling, DAX metrics, and decision-oriented visuals.
+
+---
+
+### 🎓 Education & Certifications
+- **M.S. in Computer Science** — Kent State University, USA (2023 - 2024)
+- **B.E. in Computer Science** — Vasavi College of Engineering, Hyderabad, India (2017 - 2021)
+- **Certifications:**
+  - Microsoft Certified: Power BI Analyst Associate
+  - Microsoft Certified: Azure Data Fundamentals
+  - Tata Data Visualization Job Simulation (Forage)
+  - NPTEL (Data Structures in Python, Intro to Machine Learning)
