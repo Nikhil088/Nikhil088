@@ -9,13 +9,12 @@
 ---
 
 ### 🔍Overview
-- **Most Recent Role:** Web Content & Data Analyst, OrbisIQ Inc., USA(Dec 2025 - Nov 2026)
-- **Previous Role:** 
-- **M.S. in Computer Science**, Kent State University, USA(2023 - 2024)
-- **B.E. in Computer Science**, Vasavi College of Engineering, Hyderabad(2017 - 2021)
+- **Most Recent Role:** Web Content & Data Analyst, OrbisIQ Inc., USA (Dec 2025 - Nov 2026)
+- **M.S. in Computer Science**, Kent State University, USA (2023 - 2024)
+- **B.E. in Computer Science**, Vasavi College of Engineering, Hyderabad (2017 - 2021)
 - **Work Experience:**
-  - Full Stack Developer, Bright Mind Enrichment & Schooling, USA(Feb 2025 - Nov 2025)
-  - Data Analyst, Axtria India Pvt Ltd., (Feb 2022 - Dec 2022)
+  - Full Stack Developer, Bright Mind Enrichment & Schooling, USA (Feb 2025 - Nov 2025)
+  - Data Analyst, Axtria - Ingenious Insights, India (Feb 2022 - Dec 2022)
 - **Location:** Hyderabad, India.
 
 
